@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kontak - LaundryKu</title>
+
+    <!-- Bootstrap 5 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+    />
+
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      * {
+        font-family: "Poppins", sans-serif;
+      }
+
+      body {
+        background: #f5f7fb;
+        padding-top: 80px;
+      }
+
+      /* NAVBAR */
+      .custom-navbar {
+        background: rgba(13, 110, 253, 0.95);
+        backdrop-filter: blur(10px);
+      }
+
+      .navbar-brand {
+        font-size: 1.4rem;
+      }
+
+      .nav-link {
+        color: white !important;
+        margin-left: 10px;
+        font-weight: 500;
+        transition: 0.3s;
+      }
+
+      .nav-link:hover {
+        opacity: 0.8;
+      }
+
+      /* HEADER */
+      .contact-header {
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.6), rgba(13, 110, 253, 0.7)),
+          url("https://images.unsplash.com/photo-1545173168-9f1947eebb7f?auto=format&fit=crop&w=1400&q=80");
+
+        background-size: cover;
+        background-position: center;
+        color: white;
+        text-align: center;
+        padding: 130px 20px;
+        border-radius: 0 0 40px 40px;
+      }
+
+      .contact-header h1 {
+        font-weight: 700;
+      }
+
+      /* CARD INFO */
+      .info-box {
+        background: white;
+        border-radius: 20px;
+        padding: 25px;
+        transition: all 0.3s ease;
+        border: none;
+      }
+
+      .info-box:hover {
+        transform: translateY(-7px);
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+      }
+
+      .icon-box {
+        width: 60px;
+        height: 60px;
+        background: linear-gradient(135deg, #0d6efd, #4ea3ff);
+        color: white;
+        border-radius: 15px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 24px;
+        margin-bottom: 15px;
+      }
+
+      /* FORM */
+      .contact-form {
+        background: white;
+        border-radius: 25px;
+        padding: 35px;
+      }
+
+      .form-control,
+      .form-select {
+        border-radius: 12px;
+        padding: 12px;
+        border: 1px solid #dfe5ef;
+      }
+
+      .form-control:focus,
+      .form-select:focus {
+        border-color: #0d6efd;
+        box-shadow: 0 0 0 0.15rem rgba(13, 110, 253, 0.2);
+      }
+
+      .btn-send {
+        border-radius: 12px;
+        padding: 12px;
+        font-weight: 600;
+        transition: 0.3s;
+      }
+
+      .btn-send:hover {
+        transform: translateY(-2px);
+      }
+
+      /* MAP */
+      .map-box {
+        border-radius: 25px;
+        overflow: hidden;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+        height: 420px;
+      }
+
+      /* FOOTER */
+      footer {
+        background: #111827;
+      }
+
+      /* RESPONSIVE */
+      @media (max-width: 768px) {
+        .contact-header {
+          padding: 100px 20px;
+        }
+
+        .contact-form {
+          padding: 25px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+    <nav
+      class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar shadow-sm"
+    >
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">
+          <i class="bi bi-droplet-half"></i> LaundryKu
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item">
+              <a class="nav-link" href="beranda.html">Beranda</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="katalog.html">Katalog</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link active" href="contact.html">Kontak</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="testimoni.html">Testimoni</a>
+            </li>
+
+            <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+              <a class="btn btn-light rounded-pill px-4" href="login.html">
+                Login
+              </a>
+            </li>
+
+            <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+              <a
+                class="btn btn-outline-light rounded-pill px-4"
+                href="register.html"
+              >
+                Register
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HEADER -->
+    <section class="contact-header">
+      <div class="container">
+        <h1 class="display-4 mb-3">Hubungi Kami</h1>
+        <p class="lead">
+          Laundry cepat, bersih, dan terpercaya siap melayani Anda
+        </p>
+      </div>
+    </section>
+
+    <!-- CONTENT -->
+    <section class="py-5">
+      <div class="container">
+        <div class="row g-4">
+
+          <!-- INFO -->
+          <div class="col-lg-4">
+
+            <div class="info-box shadow-sm mb-4">
+              <div class="icon-box">
+                <i class="bi bi-geo-alt-fill"></i>
+              </div>
+
+              <h5 class="fw-semibold">Alamat</h5>
+              <p class="text-muted mb-0">
+                Jl. Bersih No.123, Jakarta Selatan
+              </p>
+            </div>
+
+            <div class="info-box shadow-sm mb-4">
+              <div class="icon-box">
+                <i class="bi bi-whatsapp"></i>
+              </div>
+
+              <h5 class="fw-semibold">WhatsApp</h5>
+              <p class="text-muted mb-0">
+                +62 812-3456-7890
+              </p>
+            </div>
+
+            <div class="info-box shadow-sm">
+              <div class="icon-box">
+                <i class="bi bi-clock-fill"></i>
+              </div>
+
+              <h5 class="fw-semibold">Jam Operasional</h5>
+
+              <p class="text-muted mb-1">
+                Senin - Sabtu : 08.00 - 20.00
+              </p>
+
+              <p class="text-muted mb-0">
+                Minggu : 09.00 - 17.00
+              </p>
+            </div>
+
+          </div>
+
+          <!-- FORM -->
+          <div class="col-lg-8">
+            <div class="contact-form shadow-sm">
+
+              <h3 class="fw-bold text-primary mb-4">
+                Kirim Pesan
+              </h3>
+
+              <div class="row">
+                <div class="col-md-6 mb-3">
+                  <input
+                    type="text"
+                    class="form-control"
+                    placeholder="Nama Lengkap"
+                  />
+                </div>
+
+                <div class="col-md-6 mb-3">
+                  <input
+                    type="text"
+                    class="form-control"
+                    placeholder="Nomor WhatsApp"
+                  />
+                </div>
+              </div>
+
+              <div class="mb-3">
+                <select class="form-select">
+                  <option selected>Pilih Layanan</option>
+                  <option>Cuci Kiloan</option>
+                  <option>Cuci Setrika</option>
+                  <option>Laundry Express</option>
+                </select>
+              </div>
+
+              <div class="mb-4">
+                <textarea
+                  rows="5"
+                  class="form-control"
+                  placeholder="Pesan atau alamat penjemputan..."
+                ></textarea>
+              </div>
+
+              <button class="btn btn-primary btn-send w-100">
+                <i class="bi bi-send-fill me-2"></i>
+                Kirim Pesan
+              </button>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- MAP -->
+        <div class="mt-5">
+          <h3 class="text-center fw-bold text-primary mb-4">
+            Lokasi Kami
+          </h3>
+
+          <div class="map-box">
+
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d..."
+              width="100%"
+              height="100%"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+            ></iframe>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="text-white text-center py-4 mt-5">
+      <div class="container">
+        <h5 class="fw-bold mb-2">
+          <i class="bi bi-droplet-half"></i> LaundryKu
+        </h5>
+
+        <p class="mb-1">
+          Solusi laundry modern, cepat, dan terpercaya
+        </p>
+
+        <small class="text-light">
+          © 2026 LaundryKu. Semua Hak Dilindungi.
+        </small>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

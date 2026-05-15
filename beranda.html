@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beranda - LaundryKu</title>
+
+<!-- Bootstrap 5 -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+<style>
+
+/* BODY */
+body{
+    padding-top: 80px;
+    background: #f4f7fc;
+}
+
+/* NAVBAR */
+.custom-navbar{
+    background: #0d6efd;
+}
+
+.nav-link{
+    color: white !important;
+    margin-left: 10px;
+}
+
+/* HERO */
+.hero{
+    background:
+    linear-gradient(rgba(13,110,253,.85), rgba(13,110,253,.85)),
+    url('https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1400&q=80');
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 120px 0;
+    text-align: center;
+}
+
+.hero h1{
+    font-size: 55px;
+    font-weight: bold;
+}
+
+/* CARD */
+.feature-card{
+    border: none;
+    border-radius: 15px;
+    transition: .3s;
+}
+
+.feature-card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.icon-box{
+    width: 55px;
+    height: 55px;
+    background: #0d6efd;
+    color: white;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+</style>
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar shadow-sm">
+
+<div class="container">
+
+<a class="navbar-brand fw-bold" href="beranda.html">
+<i class="bi bi-droplet-half"></i> LaundryKu
+</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav"></button>
+
+<div class="collapse navbar-collapse" id="nav">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link active" href="beranda.html">Beranda</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="katalog.html">Katalog</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="about.html">About</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="contact.html">Kontak</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="testimoni.html">Testimoni</a>
+</li>
+
+<li class="nav-item ms-lg-3">
+<a class="btn btn-light btn-sm rounded-pill px-4" href="login.html">
+Login
+</a>
+</li>
+
+<li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+<a class="btn btn-primary border border-white btn-sm rounded-pill px-4" href="register.html">
+Registrasi
+</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+
+<div class="container">
+
+<h1>Laundry Modern & Cepat</h1>
+
+<p class="mt-3">
+Solusi laundry bersih, wangi, dan terpercaya untuk kebutuhan harian Anda
+</p>
+
+<a href="katalog.html" class="btn btn-light btn-lg mt-3">
+Lihat Katalog
+</a>
+
+</div>
+
+</section>
+
+<!-- FEATURES -->
+<section class="py-5">
+<div class="container text-center">
+
+<h2 class="fw-bold text-primary mb-5">
+Kenapa Pilih LaundryKu?
+</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="card feature-card p-4 shadow-sm">
+<div class="icon-box mx-auto">
+<i class="bi bi-lightning-charge"></i>
+</div>
+<h5>Cepat</h5>
+<p class="text-muted">Proses laundry cepat tanpa menunggu lama</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card feature-card p-4 shadow-sm">
+<div class="icon-box mx-auto">
+<i class="bi bi-shield-check"></i>
+</div>
+<h5>Aman</h5>
+<p class="text-muted">Pakaian dijaga dengan sangat hati-hati</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card feature-card p-4 shadow-sm">
+<div class="icon-box mx-auto">
+<i class="bi bi-stars"></i>
+</div>
+<h5>Bersih & Wangi</h5>
+<p class="text-muted">Hasil cucian bersih dan wangi tahan lama</p>
+</div>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white text-center py-4 mt-5">
+<p class="mb-0">© 2026 LaundryKu - Semua Hak Dilindungi</p>
+</footer>
+
+<!-- JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
